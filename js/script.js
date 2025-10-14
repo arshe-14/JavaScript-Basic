@@ -30,8 +30,8 @@ let myName = "Arshe";
 let place = "Dhaka";
 console.log("My name is" + " " + myName + ". I live in" + " " + place);
 
-let timesTable = "Times Table of 5";
-console.log(timesTable);
+let timesTableFive = "Times Table of 5";
+console.log(timesTableFive);
 
 let five = 5;
 console.log(five + " " + "x" + " " + 1 + " " + "=" + " " + five);
@@ -144,3 +144,65 @@ for (i = 1; i < 6; i++) {
   console.log(i);
 }
 // Loop Part End
+
+// For Loop Part Start
+let timesTableSeventeen = 17;
+
+for (i = 1; i <= 10; i++) {
+  console.log(`${timesTableSeventeen} X i = ${timesTableSeventeen * i}`);
+}
+// For Loop Part End
+
+// Function Part Start
+
+// Named Function Start
+function additionOfXandY() {
+  x = 20;
+  y = 78;
+  z = x + y;
+  console.log(z);
+}
+additionOfXandY(z);
+// Named Function End
+
+// Arrow Function Start
+let favMovie = () => {
+  console.log("My Name Is Khan");
+};
+favMovie();
+// Arrow Function End
+
+// Function Part End
+
+// Array Access Part Start
+let countries = ["Bangladesh", "Argentina", "Indonesia", "UAE", "USA", "UK"];
+console.log(countries);
+// Array Access Part End
+
+// Object Part Start
+let member = {
+  name: "Arshe",
+  area: "Dhaka",
+  id: 1,
+};
+console.log(member);
+
+let memberList = [
+  {
+    name: "Arshe",
+    area: "Dhaka",
+    salary: 0,
+  },
+  {
+    name: "Alice",
+    area: "UK",
+    salary: 80000,
+  },
+  {
+    name: "Bob",
+    area: "UK",
+    salary: 100000,
+  },
+];
+console.log(memberList);
+// Object Part End
